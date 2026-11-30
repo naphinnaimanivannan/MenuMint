@@ -1,0 +1,630 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MenuMint | Fresh Food, Happy Moments</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="hero" id="home">
+
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">🌿</span> MenuMint
+        </a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+        </div>
+
+        <a href="#cart" class="nav-cart">
+            🛒 My Cart
+            <span id="navCartCount">0</span>
+        </a>
+    </nav>
+
+    <div class="hero-content">
+        <span class="eyebrow">FRESH FOOD • HAPPY MOMENTS</span>
+
+        <h1>A fresh menu for<br>
+            <em>every mood.</em>
+        </h1>
+
+        <p>
+            Discover delicious food, explore new flavours
+            and enjoy every little bite.
+        </p>
+
+        <a href="#menu" class="explore-btn">
+            Explore our menu <span>→</span>
+        </a>
+    </div>
+
+    <div class="hero-note">
+        ✦ Fresh ingredients. Beautiful moments.
+    </div>
+
+</header>
+
+
+<!-- MAIN CONTENT -->
+<main class="main-container">
+
+    <!-- MENU INTRODUCTION -->
+    <section class="menu-heading" id="menu">
+
+        <div>
+            <span class="eyebrow">MADE FRESH FOR YOU</span>
+            <h2>Explore our menu</h2>
+            <p>Something delicious is waiting for you.</p>
+        </div>
+
+        <div class="open-status">
+            <span class="status-dot"></span>
+            Fresh & delicious
+        </div>
+
+    </section>
+
+
+    <!-- SEARCH BAR -->
+    <section class="menu-tools">
+
+        <div class="search-box">
+            <span>⌕</span>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for your favourite food..."
+            >
+        </div>
+
+
+        <!-- FOOD CATEGORIES -->
+        <div class="categories" id="categories">
+
+            <button class="category active" data-category="All">
+                All Items
+            </button>
+
+            <button class="category" data-category="Breakfast">
+                ☀ Breakfast
+            </button>
+
+            <button class="category" data-category="Meals">
+                🍛 Meals
+            </button>
+
+            <button class="category" data-category="Snacks">
+                🥪 Snacks
+            </button>
+
+            <button class="category" data-category="Drinks">
+                🥤 Drinks
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOD AND CART -->
+    <div class="content-layout">
+
+        <!-- FOOD SECTION -->
+        <section class="food-section">
+
+            <div class="section-label">
+                <h3>Our favourites</h3>
+                <span>Freshly prepared for you</span>
+            </div>
+
+            <div class="food-grid" id="foodGrid"></div>
+
+            <p id="noResults" class="no-results" hidden>
+                No food items found. Try another search!
+            </p>
+
+        </section>
+
+
+        <!-- SHOPPING CART -->
+        <aside class="cart-panel" id="cart">
+
+            <div class="cart-title">
+
+                <div>
+                    <span class="eyebrow">YOUR ORDER</span>
+                    <h2>My Cart 🛒</h2>
+                </div>
+
+                <span class="cart-count" id="cartCount">0</span>
+
+            </div>
+
+
+            <div id="cartItems" class="cart-items">
+
+                <div class="empty-cart">
+                    <span>🧺</span>
+                    <h3>Your cart is empty</h3>
+                    <p>Add something delicious!</p>
+                </div>
+
+            </div>
+
+
+            <!-- CART TOTAL -->
+            <div class="cart-summary">
+
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <strong id="subtotal">₹0</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>Delivery</span>
+                    <strong class="free">Free</strong>
+                </div>
+
+                <div class="total-line">
+                    <span>Total Amount</span>
+                    <strong id="total">₹0</strong>
+                </div>
+
+                <button class="checkout-btn" id="checkoutBtn">
+                    Place Order <span>→</span>
+                </button>
+
+                <p class="cart-message">
+                    Made with ♥ at MenuMint
+                </p>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+</main>
+
+
+<!-- ABOUT SECTION -->
+<section class="about-section" id="about">
+
+    <div class="about-content">
+
+        <span class="eyebrow">A LITTLE ABOUT US</span>
+
+        <h2>Good food brings<br>
+            <em>people together.</em>
+        </h2>
+
+        <p>
+            At MenuMint, we believe every meal should be
+            a happy experience. From fresh breakfasts to
+            delicious snacks and refreshing drinks,
+            there's something for everyone.
+        </p>
+
+    </div>
+
+    <div class="about-icon">
+        🌿
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-logo">🌿 MenuMint</div>
+
+    <p>Freshly made. Lovingly served.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+    </div>
+
+    <small>
+        © 2026 MenuMint. All rights reserved.
+    </small>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script>
+
+// FOOD MENU DATA
+
+const foods = [
+
+    {
+        id: 1,
+        name: "Masala Dosa",
+        category: "Breakfast",
+        price: 60,
+        description: "Crispy dosa with delicious potato masala.",
+        image: "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=600"
+    },
+
+    {
+        id: 2,
+        name: "Idli Sambar",
+        category: "Breakfast",
+        price: 40,
+        description: "Soft idlis served with hot sambar.",
+        image: "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600"
+    },
+
+    {
+        id: 3,
+        name: "Veg Fried Rice",
+        category: "Meals",
+        price: 80,
+        description: "Fresh vegetables tossed with aromatic rice.",
+        image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600"
+    },
+
+    {
+        id: 4,
+        name: "Paneer Burger",
+        category: "Snacks",
+        price: 90,
+        description: "Delicious burger with a paneer patty.",
+        image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+    },
+
+    {
+        id: 5,
+        name: "Veg Sandwich",
+        category: "Snacks",
+        price: 50,
+        description: "Toasted sandwich with fresh vegetables.",
+        image: "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600"
+    },
+
+    {
+        id: 6,
+        name: "French Fries",
+        category: "Snacks",
+        price: 70,
+        description: "Golden crispy fries with seasoning.",
+        image: "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600"
+    },
+
+    {
+        id: 7,
+        name: "Fresh Lime Juice",
+        category: "Drinks",
+        price: 30,
+        description: "Refreshing lime drink served chilled.",
+        image: "https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=600"
+    },
+
+    {
+        id: 8,
+        name: "Cold Coffee",
+        category: "Drinks",
+        price: 60,
+        description: "Creamy and refreshing chilled coffee.",
+        image: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+    }
+
+];
+
+
+// CART AND CATEGORY VARIABLES
+
+let cart = {};
+let selectedCategory = "All";
+
+const foodGrid = document.getElementById("foodGrid");
+const searchInput = document.getElementById("searchInput");
+
+
+// DISPLAY FOOD ITEMS
+
+function renderFoods() {
+
+    const search = searchInput.value.toLowerCase();
+
+    const filteredFoods = foods.filter(food => {
+
+        const matchesCategory =
+            selectedCategory === "All" ||
+            food.category === selectedCategory;
+
+        const matchesSearch =
+            food.name.toLowerCase().includes(search) ||
+            food.description.toLowerCase().includes(search);
+
+        return matchesCategory && matchesSearch;
+
+    });
+
+
+    foodGrid.innerHTML = filteredFoods.map(food => `
+
+        <article class="food-card">
+
+            <div class="food-image">
+
+                <img
+                    src="${food.image}"
+                    alt="${food.name}"
+                    loading="lazy"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x400/f0eadf/596b50?text=MenuMint'"
+                >
+
+                <span class="food-tag">
+                    ${food.category}
+                </span>
+
+            </div>
+
+
+            <div class="food-details">
+
+                <div class="food-name-price">
+
+                    <h3>${food.name}</h3>
+
+                    <strong>₹${food.price}</strong>
+
+                </div>
+
+                <p>${food.description}</p>
+
+                <button
+                    class="add-btn"
+                    onclick="addToCart(${food.id})"
+                >
+                    + Add to Cart
+                </button>
+
+            </div>
+
+        </article>
+
+    `).join("");
+
+
+    document.getElementById("noResults").hidden =
+        filteredFoods.length !== 0;
+
+}
+
+
+// ADD FOOD TO CART
+
+function addToCart(id) {
+
+    cart[id] = (cart[id] || 0) + 1;
+
+    renderCart();
+
+}
+
+
+// CHANGE FOOD QUANTITY
+
+function changeQuantity(id, change) {
+
+    cart[id] = (cart[id] || 0) + change;
+
+    if (cart[id] <= 0) {
+        delete cart[id];
+    }
+
+    renderCart();
+
+}
+
+
+// DISPLAY CART
+
+function renderCart() {
+
+    const cartItems = document.getElementById("cartItems");
+
+    const entries = Object.entries(cart);
+
+    let totalItems = 0;
+    let totalPrice = 0;
+
+
+    if (entries.length === 0) {
+
+        cartItems.innerHTML = `
+
+            <div class="empty-cart">
+                <span>🧺</span>
+                <h3>Your cart is empty</h3>
+                <p>Add something delicious!</p>
+            </div>
+
+        `;
+
+    } else {
+
+        cartItems.innerHTML = entries.map(([id, quantity]) => {
+
+            const food = foods.find(
+                item => item.id === Number(id)
+            );
+
+            const itemTotal = food.price * quantity;
+
+            totalItems += quantity;
+            totalPrice += itemTotal;
+
+
+            return `
+
+                <div class="cart-item">
+
+                    <div class="cart-item-info">
+
+                        <h4>${food.name}</h4>
+
+                        <p>
+                            ₹${food.price} × ${quantity}
+                        </p>
+
+                    </div>
+
+
+                    <div class="quantity-control">
+
+                        <button
+                            onclick="changeQuantity(${id}, -1)"
+                            aria-label="Remove one"
+                        >
+                            −
+                        </button>
+
+                        <span>${quantity}</span>
+
+                        <button
+                            onclick="changeQuantity(${id}, 1)"
+                            aria-label="Add one"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            `;
+
+        }).join("");
+
+    }
+
+
+    // UPDATE CART TOTALS
+
+    document.getElementById("cartCount").textContent =
+        totalItems;
+
+    document.getElementById("navCartCount").textContent =
+        totalItems;
+
+    document.getElementById("subtotal").textContent =
+        "₹" + totalPrice;
+
+    document.getElementById("total").textContent =
+        "₹" + totalPrice;
+
+}
+
+
+// CATEGORY FILTER
+
+document.getElementById("categories")
+    .addEventListener("click", event => {
+
+        const button = event.target.closest(".category");
+
+        if (!button) return;
+
+
+        document.querySelectorAll(".category")
+            .forEach(btn => btn.classList.remove("active"));
+
+
+        button.classList.add("active");
+
+        selectedCategory = button.dataset.category;
+
+        renderFoods();
+
+    });
+
+
+// SEARCH FOOD
+
+searchInput.addEventListener("input", renderFoods);
+
+
+// PLACE ORDER
+
+document.getElementById("checkoutBtn")
+    .addEventListener("click", () => {
+
+        if (Object.keys(cart).length === 0) {
+
+            alert("Your cart is empty! Add some food first.");
+
+            return;
+
+        }
+
+
+        const order = Object.entries(cart).map(([id, quantity]) => {
+
+            const food = foods.find(
+                item => item.id === Number(id)
+            );
+
+            return `${food.name} x ${quantity} = ₹${food.price * quantity}`;
+
+        }).join("\n");
+
+
+        const total = Object.entries(cart).reduce(
+            (sum, [id, quantity]) => {
+
+                const food = foods.find(
+                    item => item.id === Number(id)
+                );
+
+                return sum + food.price * quantity;
+
+            }, 0
+        );
+
+
+        alert(
+
+            "WELCOME TO MENUMINT!\n\n" +
+            "YOUR ORDER SUMMARY\n\n" +
+            order +
+            "\n\nTotal Amount: ₹" + total +
+            "\n\nThank you for choosing MenuMint!"
+
+        );
+
+    });
+
+
+// INITIALIZE WEBSITE
+
+renderFoods();
+renderCart();
+
+</script>
+
+</body>
+</html>
